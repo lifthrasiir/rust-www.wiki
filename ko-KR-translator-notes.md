@@ -8,7 +8,7 @@ Rust | Rust | 번역 안 함 (받침 없음)
 Cargo | Cargo | 번역 안 함 (받침 없음)
 Mozilla | Mozilla | 번역 안 함...? (받침 없음)
 Stack Overflow | Stack Overflow | 번역 안 함 (받침 없음)
-The Rust Programming Language (TRPL) | <<Rust 프로그래밍 언어>> | The Book이라는 별칭을 쓰기 어려우므로 풀어 씀
+The Rust Programming Language (TRPL) | << Rust 프로그래밍 언어>> | The Book이라는 별칭을 쓰기 어려우므로 풀어 씀
 Rust by Examples | <<예제로 보는 Rust>>
 This Week in Rust (TWiR) | <이번 주 Rust에서는>
 
